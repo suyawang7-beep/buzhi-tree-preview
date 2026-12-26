@@ -1647,7 +1647,7 @@ window.BUZHI_TREE_CANOPY={"desktop":[[46.04,45.93,1],[52.92,20.0,1],[23.75,38.89
   fx.setNoTreeUrls({ desktop: { day: A.noTreeDeskDay, night: A.noTreeDeskNight }, mobile: { day: A.noTreeMobDay, night: A.noTreeMobNight } });
   fx.prepareIntro();
 
-  $('fxp-open').onclick = () => if (audio) { if (!audio.isEnabled()) { audio.setEnabled(true, { persist: false }); syncAudioBtn(); } audio.playIntro(); } fx.playIntro();
+  $('fxp-open').onclick = () => { if (audio) { if (!audio.isEnabled()) { audio.setEnabled(true, { persist: false }); syncAudioBtn(); } audio.playIntro(); } fx.playIntro(); }
   $('fxp-skip').onclick = () => fx.skipIntro();
 
   function openWish() { $('fxp-dlg-title').textContent = '写下心愿'; $('fxp-dlg-msg').textContent = '审核通过后匿名挂上树。'; $('fxp-wish-form').hidden = false; $('fxp-dialog').showModal(); }
